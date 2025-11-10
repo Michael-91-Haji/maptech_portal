@@ -1,0 +1,188 @@
+@keyframes bouncey {
+    0% {
+        opacity: 0;
+        transform: translateX(0);
+    }
+    40% {
+        opacity: 0.5;
+        transform: translateX(-60px);
+    }
+    60% {transform: translateX(0);}
+    80% {transform: translateX(-18px);}
+    100% {transform: translateX(0);}
+}
+
+@keyframes fadeInScale {
+    0% {
+        opacity: 0;
+        transform: scale(0.3);
+    }
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes slideInRight {
+    0% {transform: translateX(50px);}
+    100% {transform: translateX(0);}
+}
+
+body {
+    display: flex;
+    background: linear-gradient(135deg, red 0%, blue 100%);
+    color: white;
+    flex-direction: column;
+    height: 100vh;
+    margin: 0;
+    box-sizing: border-box;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Poppins', sans-serif;
+}
+
+form {
+    display: flex;
+    background-color: white;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: none;
+    width: 320px;
+    padding-bottom: 1rem;
+    border-radius: 5px;
+    box-shadow: 0 0 8px 4px rgba(0, 0, 0, 0.1);
+    opacity: 0;
+    transform: scale(0.3);
+    animation: fadeInScale 1.3s ease-out forwards;
+}
+
+.icon {
+    width: 25px;
+    height: 25px;
+    font-size: 1.2rem;
+}
+
+.logo-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.logo-header {
+    background: linear-gradient(90deg,red, blue);
+    -webkit-text-fill-color: transparent;
+    -webkit-background-clip: text;
+    background-clip: text;
+    text-align: center;
+    margin-top: 5px;
+    text-transform: uppercase;
+    font-weight: 700;
+    font-size: 1.5rem;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    padding: 0.5rem;
+    position: relative;
+}
+
+input {
+    padding: 0.9rem;
+    font-size: 1rem;
+    font-weight: 500;
+    background-color: transparent;
+    border: 1px solid #2b394e;
+    outline: none;
+    border-radius: 3px;
+    width: 260px;
+}
+
+input:focus {
+    border: 1px solid blue;
+}
+
+label {
+    display: flex;
+    gap: 0.5px;
+    align-items: center;
+    position: absolute;
+    font-size: 1.2rem;
+    top: 1.2rem;
+    left: 1rem;
+    pointer-events: none;
+    color: rgb(148, 147, 147);
+    transition: 0.3s all ease;
+}
+
+input:focus + label, 
+input:not(:placeholder-shown) +label {
+    transform: translateY(-25px);
+    background-color: white;
+    color: blue;
+    fill: blue;
+    font-size: 1rem;
+    font-weight: 500;
+    padding: 0 0.3rem;
+    border-radius: 2px;
+}
+
+#login-btn {
+    padding: 0.6rem;
+    margin-top: -1rem;
+    width: 290px;
+    background: linear-gradient(135deg, red 0%, blue 100%);
+    color: white;
+    font-size: 1.2rem;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    transition: 0.4s  ease;
+}
+
+#login-btn:hover {
+    background: linear-gradient(135deg, blue 0%, red 100%);
+}
+
+#error-wrapper {
+    display: none;
+    background-color: rgba(255, 0, 0, 0.875);
+    padding: 1rem;
+    width: 80%;
+    margin-top: -0.6rem;
+    margin-bottom: 1rem;
+    border-radius: 5px;
+    animation: bouncey 0.4s ease-out forwards;
+}
+
+.wrapper-content {
+    display: flex;
+    align-items: center;
+    justify-content:space-between;
+    gap: 0.5rem;
+}
+
+#wrongCredential {
+    text-align: center;
+    font-size: 0.9rem;
+}
+
+#close {
+    font-size: 1.3rem;
+    cursor: pointer;
+}
+
+
+footer {
+    display: flex;
+}
+
+footer p {
+    font-size: 1rem;
+    font-weight: 500;
+    transform: scale(0.3);
+    animation: fadeInScale 1s ease-out forwards;
+}
+

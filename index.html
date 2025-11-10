@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Portal | Maptech Tanzania</title>
+    <meta name="description" content="Leading ICT solutions provider in Dar es Salaam offering security systems, networking, IT infrastructure, cloud computing, and digital transformation services.">
+    <meta name="author" content="Map Technologies Company Ltd">
+    <meta name="keywords" content="ICT solutions Tanzania, security systems Dar es Salaam, CCTV installation, networking services, IT infrastructure, cloud computing, digital transformation, Web3, blockchain, branding services">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="maptech-logo.png" type="image/png">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Audiowide&family=Orbitron:wght@400..900&family=Oswald:wght@200..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+    <form id="login-form" action="#" method="#">
+        
+        <div class="logo-container">
+            <img src="maptech-logo.png" alt="maptech-logo" />
+        </div>
+        <h1 class="logo-header">MAPTECH MANAGEMENT<br> PORTAL</h1>
+        <div id="error-wrapper">
+            <div class="wrapper-content">
+                <span id="wrongCredential"></span>
+
+                <span id="close"><i class="ri-close-circle-line"></i></span>
+            </div>
+        </div>
+        <div class="input-group">
+            <input type="text" id="username" name="username" placeholder=" ">
+            <label for="username">
+                <span class="icon"><i class="ri-user-3-line"></i></span>
+                Username
+            </label>
+            <span id="errorMessage" style="color:red; font-weight: 500;"></span>
+        </div>
+
+        <div class="input-group">
+            <input type="password" id="password" name="password" placeholder=" ">
+            <label for="password">
+                    <span class="icon"><i class="ri-lock-fill"></i></span>
+                Password
+            </label>
+            <span id="errorMessage2" style="color:red; font-weight:500;"></span>
+        </div>
+        <br>
+
+        <button id="login-btn">
+          <span class="btn-text">Login</span>
+          <span class="loader"></span>
+        </button>
+
+
+    </form>
+
+    <footer>
+        <p>&COPY; <span id="current-year"></span> Maptech. All Rights Reserved.</p>
+    </footer>
+
+
+    <script src="script.js"></script>
+</body>
