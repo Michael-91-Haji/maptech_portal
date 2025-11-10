@@ -70,6 +70,12 @@ form {
     align-items: center;
 }
 
+.logo-container img {
+    max-width: 100px;
+    padding-top: 1rem;
+    cursor: pointer;
+}
+
 .logo-header {
     background: linear-gradient(90deg,red, blue);
     -webkit-text-fill-color: transparent;
